@@ -1,6 +1,9 @@
 # Symulator ruchu dwukabinowych wind ze sterowaniem opartym na uczeniu ze wzmocnieniem
 
-Kod źródłowy do pracy inżynierskiej „Symulator ruchu dwukabinowych wind ze sterowaniem opartym na uczeniu ze wzmocnieniem”, Olga Dziuba,
+Kod źródłowy do pracy inżynierskiej „Symulator ruchu dwukabinowych wind ze sterowaniem opartym na uczeniu ze wzmocnieniem”
+
+Olga Dziuba
+
 Politechnika Wrocławska, Wydział Informatyki i Telekomunikacji, 2026
 
 ## Wymagania
